@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Saya</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">nama<span>anda</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Saya</a>
+        <a href="#menu">Portofolio</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="https://github.com" target="_blank" id="github-button"><i data-feather="github"></i></a>
+        <a href="https://linkedin.com" target="_blank" id="linkedin-button"><i data-feather="linkedin"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Halo, Saya <span>Web Developer</span></h1>
+        <p>
+          Membangun antarmuka website yang modern, responsif, dan fungsional untuk kebutuhan digital Anda.
+        </p>
+        <a href="#menu" class="cta">Lihat Karya Saya</a>
+      </main>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Saya</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang-saya.jpg" alt="Tentang Saya" />
+        </div>
+        <div class="content">
+          <h3>Siapa saya dan apa yang saya kerjakan?</h3>
+          <p>
+            Saya adalah seorang pengembang web yang berfokus pada pembuatan website interaktif menggunakan HTML, CSS, dan JavaScript.
+          </p>
+          <p>
+            Saya senang mengubah ide kompleks menjadi desain yang sederhana, bersih, dan mudah digunakan oleh siapa saja di berbagai perangkat.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Project / Menu Section start -->
+    <section id="menu" class="menu">
+      <h2><span>Karya</span> Terbaru</h2>
+      <p>
+        Berikut adalah beberapa proyek pilihan yang pernah saya kerjakan.
+      </p>
+
+      <div class="row">
+        <div class="menu-card">
+          <img src="img/project/1.jpg" alt="Project 1" class="menu-card-img" />
+          <h3 class="menu-card-title">- Website UMKM -</h3>
+          <p class="menu-card-price">HTML, CSS, JS</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/project/1.jpg" alt="Project 2" class="menu-card-img" />
+          <h3 class="menu-card-title">- Landing Page -</h3>
+          <p class="menu-card-price">Responsive Design</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/project/1.jpg" alt="Project 3" class="menu-card-img" />
+          <h3 class="menu-card-title">- Aplikasi Kasir -</h3>
+          <p class="menu-card-price">Web App</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/project/1.jpg" alt="Project 4" class="menu-card-img" />
+          <h3 class="menu-card-title">- UI/UX Redesign -</h3>
+          <p class="menu-card-price">Figma & CSS</p>
+        </div>
+      </div>
+    </section>
+    <!-- Project / Menu Section end -->
+
+    <!-- Contact Section start (Tanpa Maps) -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Saya</h2>
+      <p>
+        Tertarik untuk berkolaborasi atau memiliki pertanyaan? Silakan kirim pesan melalui formulir di bawah ini.
+      </p>
+
+      <div class="row">
+        <form action="">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="Nama Lengkap" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" placeholder="Alamat Email" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="message-square"></i>
+            <input type="text" placeholder="Pesan Anda" required />
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section end -->
+
+    <!-- Footer start -->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="github"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Saya</a>
+        <a href="#menu">Portofolio</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="">Nama Anda</a>. | &copy; 2026.</p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
