@@ -23,6 +23,7 @@ body {
   font-family: "Poppins", sans-serif;
   background-color: var(--bg);
   color: var(--text-main);
+  overflow-x: hidden;
 }
 
 /* Navbar */
@@ -100,7 +101,7 @@ body {
     url("../img/mee.jpeg");
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: center;
+  background-position: center 20%;
   position: relative;
 }
 
@@ -218,8 +219,12 @@ body {
 
 .about .row .about-img img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
   border-radius: 0.8rem;
   object-fit: cover;
+  object-position: center 15%;
+  display: block;
 }
 
 .about .row .content {
@@ -374,6 +379,7 @@ body {
   width: 100%;
   height: 20rem;
   object-fit: cover;
+  object-position: center 20%;
   border-radius: 0.5rem;
 }
 
@@ -435,13 +441,6 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-}
-
-.contact .quick-links.form-links {
-  justify-content: center;
-  margin-top: 2.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .contact .quick-btn {
@@ -561,7 +560,7 @@ footer .credit span {
   }
 }
 
-/* Tablet */
+/* Tablet & HP Besar */
 @media (max-width: 758px) {
   html {
     font-size: 62.5%;
@@ -602,14 +601,20 @@ footer .credit span {
     transform: scaleX(0.2);
   }
 
+  .hero {
+    min-height: 78vh;
+    background-position: center 20%;
+  }
+
   .about .row {
     flex-wrap: wrap;
   }
 
   .about .row .about-img img {
-    height: 24rem;
+    height: auto;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
-    object-position: center;
+    object-position: center 15%;
   }
 
   .about .row .content {
@@ -638,5 +643,16 @@ footer .credit span {
 @media (max-width: 450px) {
   html {
     font-size: 55%;
+  }
+
+  .hero {
+    min-height: 72vh;
+    background-position: center 22%;
+  }
+
+  .about .row .about-img img {
+    aspect-ratio: 1 / 1;
+    max-height: 34rem;
+    object-position: center 12%;
   }
 }
