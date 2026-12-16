@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Azzahra Nur Shafaratul — Portofolio</title>
+    <title>MyPortofolio.</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,600;0,700;1,700&display=swap"
       rel="stylesheet"
     />
 
@@ -24,161 +24,314 @@
   <body>
     <!-- Navbar start -->
     <nav class="navbar">
-      <a href="#home" class="navbar-logo">My<span>Portofolio</span></a>
+      <a href="#home" class="navbar-logo">My<span>Portofolio.</span></a>
 
       <div class="navbar-nav">
         <a href="#home">Home</a>
-        <a href="#about">Tentang Saya</a>
-        <a href="#menu">Projek</a>
-        <a href="#experience">Pengalaman</a>
-        <a href="#contact">Kontak</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#experience-eskul">Experience</a>
+        <a href="#contact">Contact</a>
       </div>
 
       <div class="navbar-extra">
-        <a href="https://github.com/azzahrashafaratul" target="_blank" id="github-button">
+        <a
+          href="https://github.com/azzahrashafaratul"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="github-button"
+          aria-label="GitHub"
+        >
           <i data-feather="github"></i>
         </a>
-        <a href="#contact" id="mail-button">
-          <i data-feather="mail"></i>
+        <a
+          href="https://www.instagram.com/zz_nsss/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="ig-button"
+          aria-label="Instagram"
+        >
+          <i data-feather="instagram"></i>
         </a>
-        <a href="#" id="hamburger-menu">
+        <a href="#" id="hamburger-menu" aria-label="Menu">
           <i data-feather="menu"></i>
         </a>
       </div>
     </nav>
     <!-- Navbar end -->
 
-    <!-- 1. Home / Hero Section start -->
+    <!-- Hero Section start -->
     <section class="hero" id="home">
       <main class="content">
-        <h1>Hai, Saya <span>Azzahra</span></h1>
+        <p class="hero-kicker">SOFTWARE ENGINEERING</p>
+        <h1>Hi, I'm <span>Azzahra Nur Shafaratul.</span></h1>
         <p>
-          Siswi kelas XI RPL 1 SMKN 1 Majalengka yang sedang belajar mendalami pemrograman web dan pengembangan aplikasi berbasis web.
+          Software Engineering student in XI RPL 1 at SMKN 1 Majalengka with a
+          growing interest in web development, UI/UX design, and application
+          building.
         </p>
-        <a href="#about" class="cta">Tentang Saya</a>
+        <div class="hero-btns">
+          <a href="#about" class="cta">About Me</a>
+          <a href="#contact" class="cta cta-outline">Contact Me</a>
+        </div>
       </main>
     </section>
-    <!-- 1. Home / Hero Section end -->
+    <!-- Hero Section end -->
 
-    <!-- 2. About Section start -->
+    <!-- About Section start -->
     <section id="about" class="about">
-      <h2><span>Tentang</span> Saya</h2>
+      <h2><span>About</span> Me</h2>
 
       <div class="row">
         <div class="about-img">
-          <img src="img/aboutme.jpeg" alt="Tentang Azzahra Nur Shafaratul" />
+          <img src="img/aboutme.jpeg" alt="Azzahra Nur Shafaratul" />
         </div>
         <div class="content">
-          <h3>Siswi XI RPL 1 SMKN 1 Majalengka yang Terus Belajar Ngoding</h3>
+          <h3>Knowing Myself Closer</h3>
           <p>
-            Halo,perkenalkan saya Azzahra Shafaratul, siswi kelas XI jurusan Rekayasa Perangkat Lunak (RPL) di SMKN 1 Majalengka. Sekarang saya lagi fokus mendalami pemrograman web dan pengembangan aplikasi berbasis web mulai dari HTML, CSS, PHP, sampai Laravel. Walaupun materinya lumayan menantang, saya mau terus belajar dan memahami jurusan ini lebih dalam lagi.
+            Hi! I'm Azzahra Shafaratul, a Software Engineering student XI RPL 1
+            at SMKN 1 Majalengka who is currently learning to dive deeper into
+            web programming and web application development. Even though the
+            materials can be quite challenging, I want to keep learning and
+            understand this major even more deeply.
           </p>
           <p>
-            Di luar urusan coding, saya punya hobi mendengarkan musik, baca novel, dan main gitar (masih sambil belajar juga). Saya juga aktif ikut ekstrakurikuler English Speaking Club (ESC) di SMK.
+            Outside of coding, I enjoy listening to music, reading novels, and
+            playing guitar (still in the learning stage). I am also actively
+            involved in the English Speaking Club (ESC) extracurricular in
+            vocational high school.
           </p>
         </div>
       </div>
     </section>
-    <!-- 2. About Section end -->
+    <!-- About Section end -->
 
-    <!-- 3. Project Section start -->
-    <section id="menu" class="menu">
-      <h2><span>Projek</span> Saya</h2>
+    <!-- Education Section start -->
+    <section id="education" class="education">
+      <h2><span>My</span> Education</h2>
       <p>
-        Beberapa projek yang pernah saya kerjakan.
+        Education at this time &amp; core technical focus in Software
+        Engineering (RPL)
       </p>
 
-      <div class="row">
-        <div class="menu-card">
-          <img src="img/">
+      <div class="edu-highlight">
+        <h3>SMK Negeri 1 Majalengka</h3>
+        <p class="edu-focus">
+          Concentration of Expertise: Software Engineering (RPL)
+        </p>
+        <p class="edu-desc">
+          Currently enrolled in a Software Engineering vocational program, where
+          I build foundational skills in web development, relational databases,
+          UI/UX design, and application development.
+        </p>
+      </div>
 
       <div class="row">
-        <div class="menu-card">
-          <img src="img/">
+        <div class="education-card">
+          <i data-feather="code" class="edu-icon"></i>
+          <h3 class="education-card-title">- Web Development -</h3>
+          <p class="education-card-desc">
+            HTML, CSS, JavaScript, PHP &amp; Laravel
+          </p>
+        </div>
 
-    <!-- 4. Experience Section start -->
-    <section id="experience" class="menu">
-      <h2><span>Pengalaman</span> & Organisasi</h2>
-      <p>
-        Ekstrakurikuler dan organisasi yang pernah dan sedang saya ikuti.
-      </p>
+        <div class="education-card">
+          <i data-feather="database" class="edu-icon"></i>
+          <h3 class="education-card-title">- Database MySQL -</h3>
+          <p class="education-card-desc">
+            Relational Database Structure &amp; Query
+          </p>
+        </div>
 
-      <div class="row">
-        <div class="menu-card">
-          <img src="img/esc.jpeg" alt="English Speaking Club" class="menu-card-img" />
-          <h3 class="menu-card-title">- English Speaking Club (ESC) -</h3>
-          <p class="menu-card-price">SMKN 1 Majalengka • Aktif</p>
+        <div class="education-card">
+          <i data-feather="layout" class="edu-icon"></i>
+          <h3 class="education-card-title">- UI/UX Design -</h3>
+          <p class="education-card-desc">
+            Wireframing &amp; Prototyping with Figma &amp; Canva
+          </p>
         </div>
-        <div class="menu-card">
-          <img src="img/osis.jpeg" alt="OSIS" class="menu-card-img" />
-          <h3 class="menu-card-title">- OSIS -</h3>
-          <p class="menu-card-price">Organisasi Siswa • SMP</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/dp.jpeg" alt="Dewan Penggalang" class="menu-card-img" />
-          <h3 class="menu-card-title">- Dewan Penggalang -</h3>
-          <p class="menu-card-price">Kepramukaan • SMP</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/paskib.jpeg" alt="Paskibra" class="menu-card-img" />
-          <h3 class="menu-card-title">- Paskibra -</h3>
-          <p class="menu-card-price">Pasukan Pengibar Bendera • SMP</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/project/1.jpg" alt="Drumband" class="menu-card-img" />
-          <h3 class="menu-card-title">- Drumband -</h3>
-          <p class="menu-card-price">Unit Drumband • SMP</p>
+
+        <div class="education-card">
+          <i data-feather="smartphone" class="edu-icon"></i>
+          <h3 class="education-card-title">- Android Studio -</h3>
+          <p class="education-card-desc">
+            Mobile App &amp; Application Fundamentals
+          </p>
         </div>
       </div>
     </section>
-    <!-- 4. Experience Section end -->
+    <!-- Education Section end -->
 
-    <!-- 5. Contact Section start -->
+    <!-- Experience & Eskul Section start -->
+    <section id="experience-eskul" class="exp-eskul">
+      <h2><span>Experience</span> &amp; Extracurricular</h2>
+      <p>Organizational experience and extracurricular activities</p>
+
+      <div class="row">
+        <div class="exp-card">
+          <div class="exp-image">
+            <img src="img/osis.jpeg" alt="OSIS" />
+          </div>
+          <div class="exp-content">
+            <span class="mini-tag">Experience • SMP</span>
+            <h3>- OSIS -</h3>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-image">
+            <img src="img/dp.jpeg" alt="Dewan Penggalang" />
+          </div>
+          <div class="exp-content">
+            <span class="mini-tag">Experience • SMP</span>
+            <h3>- Dewan Penggalang(DP) -</h3>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-image">
+            <img src="img/paskib.jpeg" alt="Paskib" />
+          </div>
+          <div class="exp-content">
+            <span class="mini-tag">Eskul • SMP</span>
+            <h3>- Paskibra -</h3>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-image">
+            <img src="img/esc.jpeg" alt="ESC" />
+          </div>
+          <div class="exp-content">
+            <span class="mini-tag">Eskul • SMK</span>
+            <h3>- English Speaking Club (ESC) -</h3>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-image">
+            <img src="img/mb.jpeg" alt="MB" />
+          </div>
+          <div class="exp-content">
+            <span class="mini-tag">Eskul • SMP</span>
+            <h3>- Drumband -</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Experience & Eskul Section end -->
+
+    <!-- Contact Section start -->
     <section id="contact" class="contact">
-      <h2><span>Kontak</span> Saya</h2>
+      <h2><span>Contact</span> Me</h2>
       <p>
-        Mau ngobrol soal belajar bareng, projek, atau sekadar terhubung? Silakan kirim pesan lewat form atau kontak di bawah ini.
+        Want to chat about web development, design ideas, or simply say hello?
+        Drop a message or connect with me through the channels below
       </p>
 
       <div class="row">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>
+            SMK Negeri 1 Majalengka<br />
+            Software Engineering (XI RPL 1)
+          </p>
+          <div class="quick-links">
+            <a href="mailto:azzahrashafaratul@gmail.com" class="quick-btn">
+              <i data-feather="mail"></i> Email
+            </a>
+            <a
+              href="https://github.com/azzahrashafaratul"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="quick-btn"
+            >
+              <i data-feather="github"></i> GitHub
+            </a>
+            <a
+              href="https://www.instagram.com/zz_nsss/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="quick-btn"
+            >
+              <i data-feather="instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+
         <form action="">
           <div class="input-group">
             <i data-feather="user"></i>
-            <input type="text" placeholder="Nama Lengkap" required />
+            <input type="text" placeholder="Your Name" required />
           </div>
           <div class="input-group">
             <i data-feather="mail"></i>
-            <input type="email" placeholder="Alamat Email" required />
+            <input type="email" placeholder="Your Email" required />
           </div>
           <div class="input-group">
             <i data-feather="message-square"></i>
-            <input type="text" placeholder="Pesan Anda" required />
+            <input type="text" placeholder="Your Message" required />
           </div>
-          <button type="submit" class="btn">Kirim Pesan</button>
+          <button type="submit" class="btn">Send Message</button>
+
+          <div class="quick-links form-links">
+            <a href="mailto:azzahrashafaratul@gmail.com" class="quick-btn">
+              <i data-feather="mail"></i> Email
+            </a>
+            <a
+              href="https://github.com/azzahrashafaratul"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="quick-btn"
+            >
+              <i data-feather="github"></i> GitHub
+            </a>
+            <a
+              href="https://www.instagram.com/zz_nsss/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="quick-btn"
+            >
+              <i data-feather="instagram"></i> Instagram
+            </a>
+          </div>
         </form>
       </div>
     </section>
-    <!-- 5. Contact Section end -->
+    <!-- Contact Section end -->
 
     <!-- Footer start -->
     <footer>
       <div class="socials">
-        <a href="https://github.com/azzahrashafaratul" target="_blank"><i data-feather="github"></i></a>
-        <a href="#"><i data-feather="instagram"></i></a>
-        <a href="#"><i data-feather="linkedin"></i></a>
-        <a href="#contact"><i data-feather="mail"></i></a>
+        <a href="mailto:azzahrashafaratul@gmail.com" aria-label="Email"
+          ><i data-feather="mail"></i
+        ></a>
+        <a
+          href="https://github.com/azzahrashafaratul"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          ><i data-feather="github"></i
+        ></a>
+        <a
+          href="https://www.instagram.com/zz_nsss/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          ><i data-feather="instagram"></i
+        ></a>
       </div>
 
       <div class="links">
         <a href="#home">Home</a>
-        <a href="#about">Tentang Saya</a>
-        <a href="#menu">Projek</a>
-        <a href="#experience">Pengalaman</a>
-        <a href="#contact">Kontak</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#experience-eskul">Experience &amp; Extracurricular</a>
+        <a href="#contact">Contact</a>
       </div>
 
       <div class="credit">
-        <p>Created by <a href="https://github.com/azzahrashafaratul">Azzahra Nur Shafaratul</a>. | &copy; 2026.</p>
+        <p>Created by <span>Azzahra Nur Shafaratul</span>. | &copy; 2026.</p>
       </div>
     </footer>
     <!-- Footer end -->
@@ -188,7 +341,21 @@
       feather.replace();
     </script>
 
-    <!-- My Javascript -->
-    <script src="js/script.js"></script>
+    <!-- My Javascript (Hamburger Menu & Click Outside) -->
+    <script>
+      const navbarNav = document.querySelector(".navbar-nav");
+      const hamburger = document.querySelector("#hamburger-menu");
+
+      hamburger.onclick = (e) => {
+        e.preventDefault();
+        navbarNav.classList.toggle("active");
+      };
+
+      document.addEventListener("click", function (e) {
+        if (!hamburger.contains(e.target) && !navbarNav.contains(e.target)) {
+          navbarNav.classList.remove("active");
+        }
+      });
+    </script>
   </body>
 </html>
